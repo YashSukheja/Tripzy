@@ -1,4 +1,4 @@
-# Group Trip Agent: build plan
+# Tripzy: build plan
 
 **Hackathon:** Edvinci AI Hackathon 2026, PS-04 (track: Open innovation)
 **Deadline:** Sunday 13 December 2026, 9:00 pm IST. Target: submitted by 7:30 pm.
@@ -31,7 +31,7 @@ fails, and hands back a plan the group can use.
 | Animation | Motion | CSS |
 | AI | Gemini free tier | Groq free tier |
 | Weather | Open-Meteo, no key | Tell the user it is unavailable |
-| Places | OpenStreetMap (Overpass) | Second Overpass server, Photon, Wikipedia |
+| Places and hotels | OpenStreetMap through Photon | Tell the user the map is unavailable |
 | Routes | OSRM, no key | Straight-line estimate, labelled as one |
 | Web search | Tavily free tier | Continue without it and say so |
 | Saved preferences | The user's browser, no database | - |
@@ -53,8 +53,9 @@ Prices are labelled as estimates, show a source where there is one, and can be e
 - **Done when:** the live link opens
 
 ### Phase 2: Travel tools and checks (1.5 h)
-- [ ] Location, weather, places, routes and web search tools, with backups
-- [ ] Budget, rain and travel-time checks in plain code, with tests
+- [x] Location, weather, places and routes tools
+- [x] Web search tool (still needs a key to test)
+- [x] Budget, rain, travel-time and made-up-place checks in plain code, with tests
 - **Done when:** each tool returns real data and the tests pass
 
 ### Phase 3: The agent (2 h)

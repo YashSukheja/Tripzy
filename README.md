@@ -18,6 +18,18 @@ npm run dev
 
 Then open http://localhost:3000.
 
+## Checks
+
+```
+npm test              # budget, rain, travel-time and made-up-place checks
+npm run check:live    # calls the real map, weather and route services
+```
+
+## Data
+
+Places and hotels: OpenStreetMap contributors (ODbL), searched through Photon.
+Weather: Open-Meteo. Routes: OSRM. Web search: Tavily.
+
 ## How AI helped build this
 
 Claude Code was used as a coding assistant to plan the project and write code.
