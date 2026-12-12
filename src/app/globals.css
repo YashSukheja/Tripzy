@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --sky: #dcebe6;
+  --ink: #10312b;
+  --ink-soft: #3f5f58;
+  --ridge-far: #9fc4b8;
+  --ridge-mid: #4f8a7a;
+  --ridge-near: #17463c;
+  --marigold: #f5a623;
+  --card: #ffffff;
+  --line: #b9d2ca;
+}
+
+@theme inline {
+  --color-sky: var(--sky);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ridge-near: var(--ridge-near);
+  --color-marigold: var(--marigold);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --font-display: var(--font-bricolage);
+  --font-body: var(--font-mukta);
+}
+
+body {
+  background: var(--sky);
+  color: var(--ink);
+  font-family: var(--font-mukta), system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--marigold);
+  outline-offset: 2px;
+}
+
+.route {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw-route 2.4s 0.3s ease-in-out forwards;
+}
+
+.stop {
+  opacity: 0;
+  animation: show-stop 0.4s ease-out forwards;
+}
+
+@keyframes draw-route {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes show-stop {
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route,
+  .stop {
+    animation: none;
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
