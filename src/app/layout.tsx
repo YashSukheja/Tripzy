@@ -15,9 +15,9 @@ const body = Mukta({
 });
 
 export const metadata: Metadata = {
-  title: "Toli: group trips, planned and checked",
+  title: "Tripzy: group trips, planned and checked",
   description:
-    "Describe your group trip in one message. Toli plans it, checks budget, weather and travel time, and fixes what doesn't fit.",
+    "Describe your group trip in one message. Tripzy plans it, checks budget, weather and travel time, and fixes what doesn't fit.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

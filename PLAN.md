@@ -27,7 +27,7 @@ fails, and hands back a plan the group can use.
 
 | Part | Choice | Backup |
 |---|---|---|
-| App | Next.js + TypeScript | - |
+| App | Next.js + TypeScript, hosted on Netlify | - |
 | Animation | Motion | CSS |
 | AI | Gemini free tier | Groq free tier |
 | Weather | Open-Meteo, no key | Tell the user it is unavailable |
@@ -43,7 +43,7 @@ Prices are labelled as estimates, show a source where there is one, and can be e
 ### Phase 0: Setup (you, about 30 min)
 - [ ] Log in to Edvinci and confirm you are registered
 - [ ] Create free Gemini, Groq and Tavily keys; put them in `.env.local` yourself
-- [ ] Create an empty public GitHub repo and a Vercel account
+- [ ] Create a public GitHub repo
 - [ ] Choose the real friend, and ask how long planning their last trip took
 
 ### Phase 1: Foundation (45 min)

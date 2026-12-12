@@ -1,4 +1,4 @@
-# Toli
+# Tripzy
 
 An AI agent that plans a group trip from one message, checks the plan against
 budget, weather and travel time, and repairs it when something doesn't fit.
